@@ -8,7 +8,7 @@ binds {
     Mod+Shift+e     { spawn-sh "noctalia msg settings-toggle"; }
     Mod+e           { spawn-sh "noctalia msg panel-toggle control-center"; }
     Mod+Escape      { spawn-sh "fm"; }
-    Alt+Escape      { spawn-sh "l-term"; }
+    // Alt+Escape      { spawn-sh "l-term"; }
     Mod+b           { spawn-sh "l-term -e 'btop'"; }
     Mod+r           { spawn-sh "noctalia msg session lock"; }
 
@@ -84,7 +84,7 @@ recent-windows {
       active-color "#ffffff80"
     }
     binds {
-      Alt+Tab { next-window scope="output"; }
-      Alt+Shift+Tab { previous-window scope="output"; }
+      // Alt+Tab { next-window scope="output"; }
+      // Alt+Shift+Tab { previous-window scope="output"; }
     }
 }
