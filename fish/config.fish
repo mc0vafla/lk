@@ -153,7 +153,7 @@ function git-wipe
 end
 
 function na 
-  fm $PWD
+  j fm $PWD
 end
 
 function u
