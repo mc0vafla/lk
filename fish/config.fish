@@ -12,11 +12,9 @@ fish_add_path ~/.local/bin
 
 alias jk="mv ~/Downloads/main.c ~/jj/win/main.c; cd ~/jj/win; make"
 
-alias nr="dbus-run-session niri --session > /dev/null 2>&1"
 alias wm="dbus-run-session win > /dev/null 2>&1"
 if test (tty) = "/dev/tty1"
   clear
-  # nr
   wm
 end
 
@@ -111,7 +109,6 @@ alias cd="z"
 alias f="fastfetch; echo ''"
 alias b="btop"
 alias o="nvim ~/.config/win/config.ini"
-alias p="cd ~/.config/niri/modules"
 alias m="nvim"
 alias ff="nvim ~/.config/fish/config.fish"
 alias ss="exec fish"
@@ -174,7 +171,6 @@ alias gl="git remote add origin git@github.com:mc0vafla/lk.git"
 alias gll="git config --global user.email sssskrol@gmail.com; git config --global user.name mc0vafla"
 alias qw="alias | fzf"
 alias mk="mkdir -p"
-alias t="noctalia msg --help | grep"
 alias pw="pw-top"
 alias qe="ssh-keygen -t ed25519 -C"
 alias wha="paru -Qs"
@@ -185,7 +181,7 @@ alias sl="ls"
 alias qq="doas nvim /etc/pacman.conf"
 alias rute="doas chown -R helminth:helminth ."
 alias j="run"
-alias nw="niri msg windows"
+alias nw="win windows"
 alias mc="cd /home/helminth/.local/share/PrismLauncher/instances"
 alias ll="lsd -alF"
 alias qs="nvim ~/.config/alacritty.toml"
@@ -205,7 +201,6 @@ alias dw="yt-dlp --extractor-args 'youtube:player_js_variant=house' -t mp3"
 alias d="dua ."
 alias gr="git status"
 alias k="cd ~/Desktop/mp3"
-alias nt="noctalia msg panel-open a"
 alias eq="nvim ~/Desktop/mp3/eq.txt"
 alias ddf="df -h | rg nvme0n1p3"
 alias dff="df -h"
@@ -227,7 +222,7 @@ alias er="cd ~/Desktop/er/; umu-run eldenring.exe"
 
 
 function fish_user_key_bindings
-  bind shift-alt-d "nvim ~/.config/niri/modules/keybinds.kdl; rp"
+  bind shift-alt-d "nvim ~/.config/win/config.ini; rp"
   bind ctrl-alt-d "nvim ~/.config/tmux/tmux.conf; rp"
   bind ctrl-q "q; rp"
   bind ctrl-f "tmux; rp"
