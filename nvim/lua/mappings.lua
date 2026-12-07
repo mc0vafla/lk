@@ -3,7 +3,7 @@ require "nvchad.mappings"
 local map = vim.keymap.set
 
 map("n", ";", ":", { desc = "CMD enter command mode" })
-map("i", "jk", "<ESC>")
+-- map("i", "jk", "<ESC>")
 map('n', '<C-q>', ':q!<CR>', { desc = 'Quit' })
 map('n', '<C-w>', ':w<CR>', { desc = 'Save' })
 

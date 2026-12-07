@@ -10,11 +10,14 @@ fish_add_path ~/.local/bin
 
 # set -Ux WINEDLLOVERRIDES "dinput8=n,b"
 
-alias nr="dbus-run-session niri --session"
+alias jk="mv ~/Downloads/main.c ~/jj/win/main.c; cd ~/jj/win; make"
+
+alias nr="dbus-run-session niri --session > /dev/null 2>&1"
 alias wm="dbus-run-session win > /dev/null 2>&1"
 if test (tty) = "/dev/tty1"
   clear
-  nr > /dev/null 2>&1
+  # nr
+  wm
 end
 
 function dell
