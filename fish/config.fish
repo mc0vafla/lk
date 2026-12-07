@@ -11,6 +11,7 @@ fish_add_path ~/.local/bin
 # set -Ux WINEDLLOVERRIDES "dinput8=n,b"
 
 alias nr="dbus-run-session niri --session"
+alias wm="dbus-run-session win > /dev/null 2>&1"
 if test (tty) = "/dev/tty1"
   clear
   nr > /dev/null 2>&1
