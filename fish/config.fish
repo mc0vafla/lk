@@ -142,16 +142,16 @@ function gss
   cd > /dev/null 2>&1
 end
 
-function git-wipe
-  cd .config > /dev/null 2>&1
-  rm -rf .git 
-  git init 
-  gs 
-  gl 
-  git branch -m el 
-  git push --set-upstream origin el -f
-  cd > /dev/null 2>&1
-end
+# function git-wipe
+#   cd .config > /dev/null 2>&1
+#   rm -rf .git 
+#   git init 
+#   gs 
+#   gl 
+#   git branch -m el 
+#   git push --set-upstream origin el -f
+#   cd > /dev/null 2>&1
+# end
 
 function na 
   j fm $PWD
