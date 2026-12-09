@@ -1,4 +1,5 @@
 zoxide init fish | source
+set -Ux TERMINAL l-term
 set -gx PROTONPATH ~/.local/share/Steam/compatibilitytools.d/UMU-Proton-10.0-4/
 set -gx WLR_NO_HARDWARE_CURSORS 1 
 set -gx UMU_RUNTIME_UPDATE 0

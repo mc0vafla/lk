@@ -1,3 +1,4 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
+SETUVAR --export TERMINAL:l\x2dterm
 SETUVAR fish_user_paths:/home/helminth/\x2elocal/bin

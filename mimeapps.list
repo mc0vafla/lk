@@ -29,6 +29,7 @@ application/x-xar=xarchiver.desktop
 application/zip=xarchiver.desktop
 image/svg+xml=mg.desktop
 application/json=nvim.desktop
+application/fish=nvim.desktop
 image/jpg=mg.desktop
 image/bmp=mg.desktop
 image/tiff=mg.desktop
@@ -40,6 +41,9 @@ video/x-msvideo=vd.desktop
 video/mpeg=vd.desktop
 video/ogg=vd.desktop
 image/svg=mg.desktop
+text/fish=nvim.desktop
+applications/terminal=l-term.desktop
+application/x-fishscript=nvim.desktop
 
 [Added Associations]
 x-scheme-handler/http=zen.desktop;xfce4-web-browser.desktop;
