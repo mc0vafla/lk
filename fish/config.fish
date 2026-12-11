@@ -1,15 +1,44 @@
 zoxide init fish | source
-set -Ux TERMINAL l-term
+
 set -gx PROTONPATH ~/.local/share/Steam/compatibilitytools.d/UMU-Proton-10.0-4/
-set -gx WLR_NO_HARDWARE_CURSORS 1 
 set -gx UMU_RUNTIME_UPDATE 0
 set -gx UMU_HTTP_RETRIES 0
+set -gx WLR_NO_HARDWARE_CURSORS 1 
+set -Ux TERMINAL l-term
 set -gx EDITOR nvim
-export GIT_SSH_COMMAND="ssh -i /home/helminth/.ssh/id_ed25519"
-export QT_QPA_PLATFORMTHEME=qt5ct QT_STYLE_OVERRIDE=kvantum
+
 fish_add_path ~/.local/bin
 
+export GIT_SSH_COMMAND="ssh -i /home/helminth/.ssh/id_ed25519"
+export QT_QPA_PLATFORMTHEME=qt5ct QT_STYLE_OVERRIDE=kvantum
+
 # set -Ux WINEDLLOVERRIDES "dinput8=n,b"
+
+# function mm 
+#     if test (count $argv) -gt 0
+#         nvim $argv -c "lua vim.schedule(function() vim.lsp.buf.format({async = true}); vim.cmd('Telescope find_files hidden=true no_ignore=true') end)"
+#     else
+#         nvim -c "lua vim.defer_fn(function() vim.cmd('Telescope find_files hidden=true no_ignore=true') end, 10)"
+#     end
+# end
+
+# function dell
+#     set wha (ls /var/cache/pacman/pkg | grep -i "download-")
+#     if test -n "$wha"
+#       doas rm -rf /var/cache/pacman/pkg/download-*
+#     else 
+#       echo "no cache found"
+#     end
+#     yes | paru -Scc 
+#     echo ""; echo ""
+#     set orphans (paru -Qtdq)
+#     if test -n "$orphans"
+#         paru -Rns $orphans
+#     else
+#         echo "no orphans found"
+#     end
+#     sync
+# end
 
 alias jk="mv ~/Downloads/main.c ~/jj/win/main.c; cd ~/jj/win; make"
 
@@ -19,23 +48,6 @@ if test (tty) = "/dev/tty1"
   wm
 end
 
-function dell
-    set wha (ls /var/cache/pacman/pkg | grep -i "download-")
-    if test -n "$wha"
-      doas rm -rf /var/cache/pacman/pkg/download-*
-    else 
-      echo "no cache found"
-    end
-    yes | paru -Scc 
-    echo ""; echo ""
-    set orphans (paru -Qtdq)
-    if test -n "$orphans"
-        paru -Rns $orphans
-    else
-        echo "no orphans found"
-    end
-    sync
-end
 
 function run --description 'Launch a program detached from the terminal'
     if test (count $argv) -eq 0
@@ -46,13 +58,6 @@ function run --description 'Launch a program detached from the terminal'
     disown
 end
 
-function mm 
-    if test (count $argv) -gt 0
-        nvim $argv -c "lua vim.schedule(function() vim.lsp.buf.format({async = true}); vim.cmd('Telescope find_files hidden=true no_ignore=true') end)"
-    else
-        nvim -c "lua vim.defer_fn(function() vim.cmd('Telescope find_files hidden=true no_ignore=true') end, 10)"
-    end
-end
 
 function z
     __zoxide_z $argv
@@ -105,7 +110,6 @@ alias gd="git diff"
 alias x="ping google.com"
 alias xx="ip link"
 alias qd="doas dua i / -i /mnt"
-alias qdd="fda /"
 alias cd="z"
 alias f="fastfetch; echo ''"
 alias b="btop"
@@ -118,11 +122,9 @@ alias i="paru -S"
 alias is="paru -Ss"
 alias ls="lsd"
 alias del="doas pacman -Rsnv"
-alias fr="nvim ~/.config/fastfetch/config.jsonc"
 alias 321='doas reboot'
 alias 123='doas poweroff'
 alias q="br"
-alias s="git clone"
 alias n="nvidia-smi"
 alias nv="nvtop"
 alias l="lsd -a"
@@ -143,34 +145,15 @@ function gss
   cd > /dev/null 2>&1
 end
 
-# function git-wipe
-#   cd .config > /dev/null 2>&1
-#   rm -rf .git 
-#   git init 
-#   gs 
-#   gl 
-#   git branch -m el 
-#   git push --set-upstream origin el -f
-#   cd > /dev/null 2>&1
-# end
-
 function na 
   j fm $PWD
 end
 
-function u
-  doas pacman -Syu
-end
-
-function uu 
-  paru -Syu
-end
-
+alias u="doas pacman -Syu"
+alias uu="paru -Syu"
 alias rg="rg -. -S"
-alias v="duf"
 alias gl="git remote add origin git@github.com:mc0vafla/lk.git"
 alias gll="git config --global user.email sssskrol@gmail.com; git config --global user.name mc0vafla"
-alias qw="alias | fzf"
 alias mk="mkdir -p"
 alias pw="pw-top"
 alias qe="ssh-keygen -t ed25519 -C"
@@ -189,7 +172,6 @@ alias qs="nvim ~/.config/alacritty.toml"
 alias qr="nvim ~/.config/nvim/lua/mappings.lua"
 alias ms="rivalcfg --z1 52263E --z2 52263E --z3 52263E"
 alias tre="tre -a"
-alias gj="cd ~/.config; rm -rf .git; git init; gs; gl; git branch -m el; git push --set-upstream origin el -f; cd"
 
 alias gimmeinit="doas mkinitcpio -p linux-zen"
 alias aurwha="pacman -Qm"
@@ -197,15 +179,10 @@ alias upd-grub="doas grub-mkconfig -o /boot/grub/grub.cfg"
 alias rp="commandline -f repaint"
 alias mr="doas nvim /etc/pacman.d/mirrorlist"
 alias dwvd="yt-dlp --merge-output-format mp4 -f 'bestvideo[height<=1080]+bestaudio/best[height<=1080]'"
-alias qp="pacman -Qtt | fzf"
 alias dw="yt-dlp --extractor-args 'youtube:player_js_variant=house' -t mp3"
 alias d="dua ."
 alias gr="git status"
 alias k="cd ~/Desktop/mp3"
-alias eq="nvim ~/Desktop/mp3/eq.txt"
-alias ddf="df -h | rg nvme0n1p3"
-alias dff="df -h"
-alias rate="wlr-randr"
 
 # nvidia
 # env __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia __VK_LAYER_NV_optimus=NVIDIA_only
