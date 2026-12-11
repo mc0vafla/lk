@@ -40,7 +40,7 @@ if test (tty) = "/dev/tty1"
   wm
 end
 
-function run --description 'Launch a program detached from the terminal'
+function run
     if test (count $argv) -eq 0
         echo "Usage: run <command> [arguments]"
         return 1
@@ -49,40 +49,35 @@ function run --description 'Launch a program detached from the terminal'
     disown
 end
 
-
-function z
-    __zoxide_z $argv
-    if test $status -eq 0
-        lsd
-    end
-end
-
-function fish_prompt
-    set -l last_status $status
-    set -l blue (set_color blue)
-    set -l magenta (set_color red)
-    set -l terracotta (set_color yellow)
-    set -l normal (set_color normal)
-    set -l prompt_status ""
-    if test $last_status -ne 0
-        set prompt_status (set_color red)"❯"$normal
-    else
-        set prompt_status "$terracotta❯$normal"
-    end
-    echo -n -s "$magenta"$USER" "$blue(prompt_pwd)" "$prompt_status" "
-end
-
-function fish_right_prompt
-    set -l last_status $status
-    set -l pink (set_color yellow)
-    set -l normal (set_color normal)
-    if fish_git_prompt > /dev/null
-        echo -n -s "$pink"(fish_git_prompt)"$normal"
-    end
-end
-
 set -g fish_greeting ""
-
+function z
+  __zoxide_z $argv
+  if test $status -eq 0
+    lsd
+  end
+end
+function fish_prompt
+  set -l last_status $status
+  set -l blue (set_color blue)
+  set -l magenta (set_color red)
+  set -l terracotta (set_color yellow)
+  set -l normal (set_color normal)
+  set -l prompt_status ""
+  if test $last_status -ne 0
+    set prompt_status (set_color red)"❯"$normal
+  else
+    set prompt_status "$terracotta❯$normal"
+  end
+  echo -n -s "$magenta"$USER" "$blue(prompt_pwd)" "$prompt_status" "
+end
+function fish_right_prompt
+  set -l last_status $status
+  set -l pink (set_color yellow)
+  set -l normal (set_color normal)
+  if fish_git_prompt > /dev/null
+    echo -n -s "$pink"(fish_git_prompt)"$normal"
+  end
+end
 if test "$USER" = "helminth"
   if set -q NVIM 
     clear
