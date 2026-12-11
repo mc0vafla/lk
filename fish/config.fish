@@ -14,14 +14,6 @@ export QT_QPA_PLATFORMTHEME=qt5ct QT_STYLE_OVERRIDE=kvantum
 
 # set -Ux WINEDLLOVERRIDES "dinput8=n,b"
 
-# function mm 
-#     if test (count $argv) -gt 0
-#         nvim $argv -c "lua vim.schedule(function() vim.lsp.buf.format({async = true}); vim.cmd('Telescope find_files hidden=true no_ignore=true') end)"
-#     else
-#         nvim -c "lua vim.defer_fn(function() vim.cmd('Telescope find_files hidden=true no_ignore=true') end, 10)"
-#     end
-# end
-
 # function dell
 #     set wha (ls /var/cache/pacman/pkg | grep -i "download-")
 #     if test -n "$wha"
@@ -47,7 +39,6 @@ if test (tty) = "/dev/tty1"
   clear
   wm
 end
-
 
 function run --description 'Launch a program detached from the terminal'
     if test (count $argv) -eq 0
