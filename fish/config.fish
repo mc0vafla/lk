@@ -32,7 +32,8 @@ export QT_QPA_PLATFORMTHEME=qt5ct QT_STYLE_OVERRIDE=kvantum
 #     sync
 # end
 
-alias jk="mv ~/Downloads/main.c ~/jj/win/main.c; cd ~/jj/win; make"
+alias jk="mv ~/Downloads/main.c ./"
+alias jkk="mv ~/Downloads/Makefile ./"
 
 alias wm="dbus-run-session win > /dev/null 2>&1"
 if test (tty) = "/dev/tty1"
