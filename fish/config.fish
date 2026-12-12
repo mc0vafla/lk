@@ -5,7 +5,7 @@ set -gx UMU_RUNTIME_UPDATE 0
 set -gx UMU_HTTP_RETRIES 0
 set -gx WLR_NO_HARDWARE_CURSORS 1 
 set -Ux TERMINAL l-term
-set -gx EDITOR nvim
+set -gx EDITOR ete
 
 fish_add_path ~/.local/bin
 
@@ -80,7 +80,7 @@ function fish_right_prompt
   end
 end
 if test "$USER" = "helminth"
-  if set -q NVIM 
+  if set -q NVIM
     clear
   else 
     clear
@@ -100,9 +100,9 @@ alias qd="doas dua i / -i /mnt"
 alias cd="z"
 alias f="fastfetch; echo ''"
 alias b="btop"
-alias o="nvim ~/.config/win/config.ini"
-alias m="nvim"
-alias ff="nvim ~/.config/fish/config.fish"
+alias o="ete ~/.config/win/config.ini"
+alias m="ete"
+alias ff="ete ~/.config/fish/config.fish"
 alias ss="exec fish"
 alias fd="fd -H --absolute-path -i"
 alias i="paru -S"
@@ -149,14 +149,13 @@ alias net="nmtui"
 
 alias dc="cd"
 alias sl="ls"
-alias qq="doas nvim /etc/pacman.conf"
+alias qq="doas ete /etc/pacman.conf"
 alias rute="doas chown -R helminth:helminth ."
 alias j="run"
 alias nw="win windows"
 alias mc="cd /home/helminth/.local/share/PrismLauncher/instances"
 alias ll="lsd -alF"
-alias qs="nvim ~/.config/alacritty.toml"
-alias qr="nvim ~/.config/nvim/lua/mappings.lua"
+alias qs="ete ~/.config/alacritty.toml"
 alias ms="rivalcfg --z1 52263E --z2 52263E --z3 52263E"
 alias tre="tre -a"
 
@@ -164,7 +163,7 @@ alias gimmeinit="doas mkinitcpio -p linux-zen"
 alias aurwha="pacman -Qm"
 alias upd-grub="doas grub-mkconfig -o /boot/grub/grub.cfg"
 alias rp="commandline -f repaint"
-alias mr="doas nvim /etc/pacman.d/mirrorlist"
+alias mr="doas ete /etc/pacman.d/mirrorlist"
 alias dwvd="yt-dlp --merge-output-format mp4 -f 'bestvideo[height<=1080]+bestaudio/best[height<=1080]'"
 alias dw="yt-dlp --extractor-args 'youtube:player_js_variant=house' -t mp3"
 alias d="dua ."
@@ -187,16 +186,15 @@ alias er="cd ~/Desktop/er/; umu-run eldenring.exe"
 
 
 function fish_user_key_bindings
-  bind shift-alt-d "nvim ~/.config/win/config.ini; rp"
-  bind ctrl-alt-d "nvim ~/.config/tmux/tmux.conf; rp"
+  bind shift-alt-d "ete ~/.config/win/config.ini; rp"
+  bind ctrl-alt-d "ete ~/.config/tmux/tmux.conf; rp"
   bind ctrl-q "q; rp"
   bind ctrl-f "tmux; rp"
   bind alt-s "dua i; rp"
   bind alt-c "gss; rp"
   bind alt-a "upd-grub; rp"
-  bind alt-d "nvim ~/.config/l/config.json; rp"
-  bind alt-f "nvim ~/.config/fish/config.fish; rp"
-  bind alt-r "doas nvim /etc/pacman.d/mirrorlist; rp"
-  bind alt-e "nvim ~/.config/nvim/lua/mappings.lua; rp"
+  bind alt-d "ete ~/.config/l/config.json; rp"
+  bind alt-f "ete ~/.config/fish/config.fish; rp"
+  bind alt-r "doas ete /etc/pacman.d/mirrorlist; rp"
   bind alt-w "na; rp"
 end
