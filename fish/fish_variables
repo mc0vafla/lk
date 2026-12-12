@@ -1,5 +1,5 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
-SETUVAR --export DATE:12\x3a19\x3a01
+SETUVAR --export DATE:12\x3a21\x3a21
 SETUVAR --export TERMINAL:l\x2dterm
 SETUVAR fish_user_paths:/home/helminth/\x2elocal/bin
