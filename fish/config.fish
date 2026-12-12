@@ -187,6 +187,7 @@ alias er="cd ~/Desktop/er/; umu-run eldenring.exe"
 
 
 function fish_user_key_bindings
+  bind alt-v ""
   bind shift-alt-d "ete ~/.config/win/config.ini; rp"
   bind ctrl-alt-d "ete ~/.config/tmux/tmux.conf; rp"
   bind ctrl-q "q; rp"
