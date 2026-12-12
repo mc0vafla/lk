@@ -6,6 +6,7 @@ set -gx UMU_HTTP_RETRIES 0
 set -gx WLR_NO_HARDWARE_CURSORS 1 
 set -Ux TERMINAL l-term
 set -gx EDITOR ete
+set DATE (date +%T)
 
 fish_add_path ~/.local/bin
 
@@ -118,7 +119,7 @@ alias l="lsd -a"
 alias e="lsblk -f"
 alias c="clear"
 alias w="wget"
-alias gs="git add . && git commit -m 1"
+alias gs="git add . && git commit -m $DATE"
 alias gp="git push"
 
 function gss
