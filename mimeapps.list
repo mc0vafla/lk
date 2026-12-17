@@ -1,0 +1,59 @@
+[Default Applications]
+# Browser
+x-scheme-handler/http=zen.desktop
+x-scheme-handler/https=zen.desktop
+x-scheme-handler/chrome=zen.desktop
+text/html=zen.desktop
+application/xhtml+xml=zen.desktop
+application/x-extension-htm=zen.desktop
+application/x-extension-html=zen.desktop
+application/x-extension-shtml=zen.desktop
+application/x-extension-xhtml=zen.desktop
+application/x-extension-xht=zen.desktop
+
+# File Manager
+inode/directory=fm.desktop
+application/x-gnome-saved-search=fm.desktop
+
+# Text & Code
+text/plain=ete.desktop
+application/json=ete.desktop
+application/octet-stream=ete.desktop
+application/fish=ete.desktop
+text/fish=ete.desktop
+application/x-fishscript=ete.desktop
+application/vnd.tcpdump.pcap=ete.desktop
+
+# Images
+image/jpeg=mg.desktop
+image/jpg=mg.desktop
+image/png=mg.desktop
+image/webp=mg.desktop
+image/gif=mg.desktop
+image/bmp=mg.desktop
+image/tiff=mg.desktop
+image/svg+xml=mg.desktop
+image/svg=mg.desktop
+
+# Video & Audio
+video/mp4=vd.desktop
+video/x-matroska=vd.desktop
+video/webm=vd.desktop
+video/quicktime=vd.desktop
+video/x-msvideo=vd.desktop
+video/mpeg=vd.desktop
+video/ogg=vd.desktop
+audio/mpeg=vd.desktop
+
+# Windows Executables
+application/vnd.microsoft.portable-executable=userapp-fish -c umu-run-0Q4YX3.desktop
+application/x-msdownload=userapp-fish -c umu-run-0Q4YX3.desktop
+
+# Apps
+x-scheme-handler/discord=vesktop.desktop
+x-scheme-handler/ror2mm=r2modman.desktop
+applications/terminal=l-term.desktop
+
+[Added Associations]
+
+[Removed Associations]
