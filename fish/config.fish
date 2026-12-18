@@ -145,7 +145,7 @@ alias fd="fd -H --absolute-path -i"
 alias rg="rg -. -S"
 alias tre="tre -a"
 
-alias dwvd="yt-dlp --js-runtimes quickjs --merge-output-format mp4 -f 'bestvideo[height<=1080]+bestaudio/best[height<=1080]'"
+alias dwvd="yt-dlp --cookies-from-browser 'firefox:/home/helminth/.config/zen/fguebmgn.Default (release)' --js-runtimes quickjs --merge-output-format mp4 -f 'bestvideo[height<=1080]+bestaudio/best[height<=1080]'"
 alias dw="yt-dlp --extractor-args 'youtube:player_js_variant=house' -t mp3"
 
 # env __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia __VK_LAYER_NV_optimus=NVIDIA_only
