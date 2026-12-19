@@ -21,7 +21,8 @@ alias nvidia-settings="nvidia-settings --config=$XDG_CONFIG_HOME/nvidia/settings
 export GIT_SSH_COMMAND="ssh -i /home/helminth/.ssh/id_ed25519"
 export QT_QPA_PLATFORMTHEME=qt5ct QT_STYLE_OVERRIDE=kvantum
 
-alias jk="mv ~/Downloads/main.c ./"
+alias jk="mv ~/Downloads/*.c ./"
+alias jh="mv ~/Downloads/*.h ./"
 alias jkk="mv ~/Downloads/Makefile ./"
 
 alias wm="dbus-run-session win > /dev/null 2>&1"
