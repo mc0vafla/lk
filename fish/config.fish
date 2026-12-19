@@ -151,7 +151,7 @@ alias dwvd="yt-dlp --cookies-from-browser 'firefox:/home/helminth/.config/zen/fg
 # env DRI_PRIME=0!
 
 alias ap="cd /usr/share/applications/"
-alias adu="doas update-desktop-database /usr/share/applications/"
+alias p="doas update-desktop-database /usr/share/applications/"
 alias fah1="umu-run '~/Desktop/fah1/Game.exe'"
 alias fah2="umu-run '~/Desktop/fah2/Game.exe'"
 alias votv="umu-run '~/Desktop/votv/VotV.exe'"
