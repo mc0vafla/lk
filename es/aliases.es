@@ -73,6 +73,7 @@ alias gimmeinit="doas mkinitcpio -p linux-zen"
 alias upd-grub="doas grub-mkconfig -o /boot/grub/grub.cfg"
 
 alias pw="pw-top"
+alias c="clear"
 alias f="fastfetch; echo ''"
 alias ms="rivalcfg --z1 52263E --z2 52263E --z3 52263E"
 
