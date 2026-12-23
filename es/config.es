@@ -2,6 +2,7 @@ include var.es
 include aliases.es
 
 alias wm="dbus-run-session win > /dev/null 2>&1"
+alias wmt="dbus-run-session win 2>/tmp/win.log"
 if test (tty) = "/dev/tty1"
   clear
   wm
