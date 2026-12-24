@@ -29,7 +29,7 @@ image/jpeg=mg.desktop
 image/jpg=mg.desktop
 image/png=mg.desktop
 image/webp=mg.desktop
-image/gif=mg.desktop
+image/gif=vd.desktop
 image/bmp=mg.desktop
 image/tiff=mg.desktop
 image/svg+xml=mg.desktop
@@ -57,3 +57,4 @@ applications/terminal=l-term.desktop
 [Added Associations]
 
 [Removed Associations]
+
