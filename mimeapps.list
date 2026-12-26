@@ -46,7 +46,7 @@ video/ogg=vd.desktop
 audio/mpeg=vd.desktop
 
 # Windows Executables
-application/vnd.microsoft.portable-executable=userapp-fish -c umu-run-0Q4YX3.desktop
+application/vnd.microsoft.portable-executable=umu-run.desktop
 application/x-msdownload=userapp-fish -c umu-run-0Q4YX3.desktop
 
 # Apps
