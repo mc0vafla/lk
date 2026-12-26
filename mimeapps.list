@@ -47,7 +47,7 @@ audio/mpeg=vd.desktop
 
 # Windows Executables
 application/vnd.microsoft.portable-executable=umu-run.desktop
-application/x-msdownload=userapp-fish -c umu-run-0Q4YX3.desktop
+application/x-msdownload=umu-run.desktop
 
 # Apps
 x-scheme-handler/discord=vesktop.desktop
