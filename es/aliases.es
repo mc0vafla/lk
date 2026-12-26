@@ -84,7 +84,7 @@ alias rg="rg -. -S"
 alias tre="tre -a"
 
 alias ap="cd /usr/share/applications/"
-alias apd="doas update-desktop-database /usr/share/applications"
+alias apd="doas update-desktop-database /usr/share/applications; update-desktop-database /home/helminth/.local/share/applications"
 alias er="cd ~/Desktop/er; umu-run eldenring.exe"
 alias votv="cd ~/Desktop/votv; umu-run VotV.exe"
 alias dsr="cd ~/Desktop/dsr; umu-run DarkSoulsRemastered.exe"
