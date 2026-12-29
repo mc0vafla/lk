@@ -32,12 +32,12 @@ fn binds
     bind alt-v ""
     bind ctrl-q "sf"
     bind alt-s "da /"
-    bind alt-z "echo ''; cache"
-    bind alt-x "echo ''; u"
-    bind alt-shift-x "echo ''; uu"
+    bind alt-z "skip; cache"
+    bind alt-x "skip; u"
+    bind alt-shift-x "skip; uu"
     bind alt-c "gss"
     bind alt-w "na"
-    bind alt-d "echo''; da -n"
+    bind alt-d "skip; da -n"
     bind alt-e "ete ~/.config/l/config.json"
 end
 

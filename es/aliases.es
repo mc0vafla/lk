@@ -26,6 +26,7 @@ end
 
 alias jk="mv ~/Downloads/main.c ./"
 alias jkk="mv ~/Downloads/Makefile ./"
+alias skip="echo ''"
 
 alias ".." = "cd .."
 alias "..."="cd ..; cd .."
