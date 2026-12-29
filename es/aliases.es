@@ -51,6 +51,7 @@ alias del="doas pacman -Rsnv"
 alias ad="pacman -Qdtq | doas pacman -Rns -"
 alias qq="doas ete /etc/pacman.conf"
 alias mr="doas ete /etc/pacman.d/mirrorlist"
+alias cache="doas rm -rf /var/cache/pacman/pkg/download*; paru -Scc"
 
 alias gd="git diff"
 alias gs="git add . && git commit -m $DATE"
