@@ -10,8 +10,6 @@
   "binds": [
     { "key": "equal", "mods": "ctrl", "action": "font_increase" },
     { "key": "minus", "mods": "ctrl", "action": "font_decrease" },
-    { "key": "x", "mods": "shift+alt", "actions": ["uu\n"] }
-    { "key": "x", "mods": "alt", "actions": ["u\n"] },
     { "key": "j", "mods": "alt", "actions": [" > /dev/null 2>&1"] },
   ]
 }
