@@ -80,8 +80,6 @@ alias ms="rivalcfg --z1 52263E --z2 52263E --z3 52263E"
 
 alias b="tm -g"
 alias m="ete"
-alias fd="fd -H --absolute-path -i"
-alias rg="rg -. -S"
 alias tre="tre -a"
 
 alias ap="cd /usr/share/applications/"
