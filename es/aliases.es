@@ -1,7 +1,7 @@
 fn gss
   cd ~/.config > /dev/null 2>&1
   set gs (gd)
-  echo ""
+  skip 
   if test -n "$gs"
     gs; gp
   else
@@ -75,7 +75,7 @@ alias upd-grub="doas grub-mkconfig -o /boot/grub/grub.cfg"
 
 alias pw="pw-top"
 alias c="clear"
-alias f="fastfetch; echo ''"
+alias f="fastfetch; skip"
 alias ms="rivalcfg --z1 52263E --z2 52263E --z3 52263E"
 
 alias b="tm -g"
