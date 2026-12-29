@@ -23,7 +23,7 @@ if is_interactive
     clear
     if has fastfetch
       fastfetch
-      echo ""
+      skip 
     end
   end
 end
