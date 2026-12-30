@@ -67,8 +67,8 @@ alias qd="ete ~/.config/es/aliases.es"
 alias xx="ete ~/.config/es/var.es"
 alias p="cd ~/.config/es"
 
-alias 321='doas reboot'
-alias 123='doas poweroff'
+alias 321="doas reboot"
+alias 123="doas poweroff"
 alias rute="doas chown -R helminth:helminth ."
 alias gimmeinit="doas mkinitcpio -p linux-zen"
 alias upd-grub="doas grub-mkconfig -o /boot/grub/grub.cfg"
